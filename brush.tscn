@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b7xy63gyrxifm"]
+
+[ext_resource type="Script" uid="uid://iwrvv2pull0l" path="res://brush.gd" id="1_qbtkd"]
+
+[node name="Brush" type="Node2D" unique_id=116358282]
+script = ExtResource("1_qbtkd")
